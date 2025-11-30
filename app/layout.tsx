@@ -9,10 +9,10 @@ import Script from 'next/script'
 
 export const metadata: Metadata = {
   title: {
-    default: 'NavSphere',
-    template: '%s - NavSphere'
+    default: '科研工具库',
+    template: '%s - 科研工具库'
   },
-  description: 'A modern navigation platform',
+  description: '汇集科研工作中常用的工具、平台和资源',
   icons: {
     icon: '/favicon.ico'
   }
